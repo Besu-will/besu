@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    --font-serif: 'Instrument Serif', Georgia, serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --besu-gold: #D4AF77;
+    --besu-gold-light: #E8CFA4;
+    --besu-gold-deep: #B88E4F;
+    --besu-bg: #09090B;
+    --besu-surface: #111114;
+    --besu-surface-elevated: #16161B;
+  }
+
+  html {
+    background-color: var(--besu-bg);
+    color: #F5F5F7;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--besu-bg);
+    color: #F5F5F7;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+
+  .font-serif-luxury {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+}
+
+.besu-pill-primary {
+  background: linear-gradient(135deg, #E8CFA4 0%, #D4AF77 50%, #B88E4F 100%);
+  color: #09090B;
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease, filter 0.2s ease;
+  box-shadow: 0 4px 20px -6px rgba(212, 175, 119, 0.45);
+}
+
+.besu-pill-primary:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px -6px rgba(212, 175, 119, 0.6);
+}
+
+.besu-card-luxury {
+  background: linear-gradient(180deg, rgba(22, 22, 27, 0.85) 0%, rgba(14, 14, 18, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease;
+}
+
+.besu-card-luxury:hover {
+  border-color: rgba(212, 175, 119, 0.35);
+  box-shadow: 0 16px 40px -20px rgba(212, 175, 119, 0.22);
+}
+
+@keyframes besuFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: besuFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up-delay {
+  animation: besuFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F3DFBE 0%, #D4AF77 55%, #B88E4F 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
